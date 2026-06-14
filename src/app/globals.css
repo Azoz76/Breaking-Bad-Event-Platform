@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d0f0a;
+  --foreground: #e8f5d0;
+  --bb-yellow: #f5c500;
+  --bb-green: #7ec850;
+  --bb-dark: #14170f;
+  --bb-card: #1b1f15;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-bb-yellow: var(--bb-yellow);
+  --color-bb-green: var(--bb-green);
+  --color-bb-dark: var(--bb-dark);
+  --color-bb-card: var(--bb-card);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.input {
+  background: var(--bb-card);
+  border: 1px solid color-mix(in srgb, var(--bb-green) 30%, transparent);
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  color: var(--foreground);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--bb-yellow);
+}
